@@ -1,0 +1,2 @@
+data/confact.csv filter=lfs diff=lfs merge=lfs -text
+data/quantemp.csv filter=lfs diff=lfs merge=lfs -text
